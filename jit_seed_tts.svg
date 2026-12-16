@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="12" y="22" font-size="15" font-weight="600" fill="#1f2328">PR time to signal, P50 (minutes)</text>
+<rect x="12" y="34" width="11" height="11" fill="#d0d7de"/><text x="28" y="44" fill="#656d76">remaining</text>
+<rect x="110" y="34" width="11" height="11" fill="#2da44e"/><text x="126" y="44" fill="#656d76">saved: jobs shorter</text>
+<rect x="262" y="34" width="11" height="11" fill="#e3912a"/><text x="278" y="44" fill="#656d76">saved: queues shorter</text>
+<text x="202" y="74" text-anchor="end" fill="#1f2328">No seed (model baseline)</text>
+<rect x="210" y="61" width="392.7" height="18" fill="#d0d7de"/>
+<text x="610.7" y="74" fill="#1f2328">91.3</text>
+<text x="202" y="108" text-anchor="end" fill="#1f2328">H200 MIG only (#994)</text>
+<rect x="210" y="95" width="387.1" height="18" fill="#d0d7de"/>
+<rect x="597.1" y="95" width="4.4" height="18" fill="#e3912a"/>
+<rect x="601.5" y="95" width="1.3" height="18" fill="#2da44e"/>
+<text x="610.7" y="108" fill="#1f2328">90.0 (-1.3)</text>
+<text x="202" y="142" text-anchor="end" fill="#1f2328">All NVIDIA pools</text>
+<rect x="210" y="129" width="279.2" height="18" fill="#d0d7de"/>
+<rect x="489.2" y="129" width="102.1" height="18" fill="#e3912a"/>
+<rect x="591.3" y="129" width="11.5" height="18" fill="#2da44e"/>
+<text x="610.7" y="142" fill="#1f2328">64.9 (-26.4)</text>
+<text x="202" y="176" text-anchor="end" fill="#1f2328">All NVIDIA and AMD pools</text>
+<rect x="210" y="163" width="278.3" height="18" fill="#d0d7de"/>
+<rect x="488.3" y="163" width="102.0" height="18" fill="#e3912a"/>
+<rect x="590.3" y="163" width="12.5" height="18" fill="#2da44e"/>
+<text x="610.7" y="176" fill="#1f2328">64.7 (-26.6)</text>
+<text x="12" y="208" fill="#656d76">Replay of 1,040 /ci run PR builds, 2026-12-08 to 12-15, FIFO queue per pool. P75 178 → 117, P90 309 → 278 with all pools seeded.</text>
+<text x="12" y="226" fill="#656d76">Half the per-job saving, or 10% more agents on the isolated pools: P50 gain 8–20 min instead of 27.</text>
+</svg>
